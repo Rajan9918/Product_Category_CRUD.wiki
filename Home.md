@@ -5,7 +5,7 @@ Welcome to the Product_Category_CRUD wiki!
 
 The complete implementation of the test is available on GitHub.
 
-GitHub Link: https://github.com/Rajan9918/Project_CRUD.git
+GitHub Link: https://github.com/Rajan9918/Product_Category_CRUD.git
 
   
 
@@ -15,7 +15,7 @@ To run the code, follow these steps:
 
 Clone the Repository:
 ```
-**git clone** https://github.com/Rajan9918/Project_CRUD.git
+**git clone** https://github.com/Rajan9918/Product_Category_CRUD.git
 ```
 ---
 ### 3)Database Setup:
